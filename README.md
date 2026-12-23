@@ -1,4 +1,4 @@
-That’s What She Said
+#That’s What She Said
 
 <p align="center">
 
@@ -10,15 +10,15 @@ A complete entertainment experience, designed around you.
 
 ⸻
 
-Overview
+##Overview
 
 That’s What She Said brings streaming, media discovery, social interaction, and personalization together in one place.
 
 Built to give you complete control over how you watch, discover, organize, and share your entertainment.
 
-Features
+##Features
 
-Playback & Streaming
+###Playback & Streaming
 
 * Advanced source filtering and organization.
 * Arabic and English source filtering.
@@ -35,7 +35,7 @@ Subtitles & Customization
 * Export your preferred subtitle fonts.
 * Embedded subtitles prioritized automatically.
 
-Social Experience
+###Social Experience
 
 * Full social system.
 * Watch Party.
@@ -44,7 +44,7 @@ Social Experience
 * Share ratings and reviews.
 * Discover what your friends are watching.
 
-Personalization
+##Personalization
 
 * Custom movie and TV show posters.
 * Custom backdrops and banners.
@@ -53,7 +53,7 @@ Personalization
 * Separate libraries and add-ons for every profile.
 * Customizable application appearance.
 
-Integrations
+##Integrations
 
 * Letterboxd integration using your username without requiring your password.
 * Full Trakt integration.
@@ -61,7 +61,7 @@ Integrations
 * Serializd integration for TV shows.
 * IMDb ratings and information.
 
-Discovery & Details
+##Discovery & Details
 
 * Detailed movie and TV show information.
 * Production information and cast details.
@@ -69,14 +69,14 @@ Discovery & Details
 * Similar title recommendations.
 * Detailed entertainment tracking.
 
-Privacy & Security
+##Privacy & Security
 
 * Passcode-protected profiles.
 * Lock individual add-ons.
 * Protect the entire add-ons section.
 * Share add-on access through private codes without exposing your add-on addresses or account credentials.
 
-Add-ons
+##Add-ons
 
 * Add extensions using QR codes.
 * Manage and organize your add-ons.
@@ -88,7 +88,7 @@ Screenshots
 
 Screenshots will be added soon.
 
-Supported Platforms
+##Supported Platforms
 
 Platform	Availability
 iOS	Supported
@@ -96,13 +96,13 @@ Android	Supported
 Android TV	Supported
 PC	Supported
 
-Languages
+##Languages
 
 * English
 * Arabic
 
 ⸻
 
-That’s What She Said
+#That’s What She Said
 
 Your library. Your people. Your experience.
