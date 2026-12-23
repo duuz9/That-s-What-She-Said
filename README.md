@@ -12,10 +12,10 @@ A complete entertainment experience built around the way you watch, discover, an
 
 </p>
 <p align="center">
-  ![iOS](https://img.shields.io/badge/iOS-Supported-black?style=flat-square)
-  ![Android](https://img.shields.io/badge/Android-Supported-green?style=flat-square)
-  ![Android TV](https://img.shields.io/badge/Android%20TV-Supported-blue?style=flat-square)
-  ![PC](https://img.shields.io/badge/PC-Supported-gray?style=flat-square)
+  ![iOS]- Supported
+  ![Android]- Supportedsquare)
+  ![Android TV]-Supported
+  ![PC]- Supported
   ![Languages](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-purple?style=flat-square)
 </p>
 
