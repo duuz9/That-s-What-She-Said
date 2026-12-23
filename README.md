@@ -87,7 +87,13 @@ Built to give you complete control over how you watch, discover, organize, and s
 
 Screenshots
 
-<!-- Add your screenshots here -->
+<!-- ## Screenshots
+
+<p align="center">
+  <img src="./IMG_7679.jpeg" width="32%">
+  <img src="./IMG_7680.jpeg" width="32%">
+  <img src="./IMG_7681.jpeg" width="32%">
+</p>Add your screenshots here -->
 
 ⸻
 
