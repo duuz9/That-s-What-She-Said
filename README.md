@@ -1,7 +1,5 @@
 # That's What She Said
 
-<h1 align="center">That's What She Said</h1>
-
 <p align="center">
   <img src="./icon.png" alt="App Logo" width="180">
 </p>
