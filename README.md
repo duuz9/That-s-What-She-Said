@@ -1,24 +1,26 @@
-#That’s What She Said
+That’s What She Said
 
 <p align="center">
-
-Streaming. Social. Personal.
-
-A complete entertainment experience, designed around you.
-
+  <img src="banner.png" alt="That's What She Said" width="100%">
+</p>
+<p align="center">
+  **Streaming. Social. Personal.**
+</p>
+<p align="center">
+  A complete entertainment experience, designed around you.
 </p>
 
 ⸻
 
-##Overview
+Overview
 
 That’s What She Said brings streaming, media discovery, social interaction, and personalization together in one place.
 
 Built to give you complete control over how you watch, discover, organize, and share your entertainment.
 
-##Features
+Features
 
-###Playback & Streaming
+Playback & Streaming
 
 * Advanced source filtering and organization.
 * Arabic and English source filtering.
@@ -35,7 +37,7 @@ Subtitles & Customization
 * Export your preferred subtitle fonts.
 * Embedded subtitles prioritized automatically.
 
-###Social Experience
+Social Experience
 
 * Full social system.
 * Watch Party.
@@ -44,24 +46,23 @@ Subtitles & Customization
 * Share ratings and reviews.
 * Discover what your friends are watching.
 
-##Personalization
+Personalization
 
 * Custom movie and TV show posters.
 * Custom backdrops and banners.
 * Use images from your own photo library.
-* Six independent profiles.
-* Separate libraries and add-ons for every profile.
-* Customizable application appearance.
+* Six separate profiles with independent libraries and add-ons.
+* Customize the app’s overall appearance.
 
-##Integrations
+Integrations
 
-* Letterboxd integration using your username without requiring your password.
+* Letterboxd integration using your username only.
 * Full Trakt integration.
 * Simkl integration.
 * Serializd integration for TV shows.
 * IMDb ratings and information.
 
-##Discovery & Details
+Discovery & Details
 
 * Detailed movie and TV show information.
 * Production information and cast details.
@@ -69,40 +70,43 @@ Subtitles & Customization
 * Similar title recommendations.
 * Detailed entertainment tracking.
 
-##Privacy & Security
+Privacy & Security
 
 * Passcode-protected profiles.
 * Lock individual add-ons.
 * Protect the entire add-ons section.
-* Share add-on access through private codes without exposing your add-on addresses or account credentials.
+* Share add-on access through private codes without exposing add-on addresses or account credentials.
 
-##Add-ons
+Add-ons
 
 * Add extensions using QR codes.
 * Manage and organize your add-ons.
-* Separate add-on configurations across profiles.
 
 ⸻
 
 Screenshots
 
-Screenshots will be added soon.
+<!-- Add your screenshots here -->
 
-##Supported Platforms
+⸻
 
-Platform	Availability
-iOS	Supported
-Android	Supported
-Android TV	Supported
-PC	Supported
+Supported Platforms
 
-##Languages
+* iOS
+* Android
+* Android TV
+* PC
+
+Languages
 
 * English
 * Arabic
 
 ⸻
 
-#That’s What She Said
-
-Your library. Your people. Your experience.
+<p align="center">
+  **That's What She Said**
+</p>
+<p align="center">
+  Your library. Your people. Your experience.
+</p>
