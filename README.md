@@ -1,10 +1,13 @@
 # That's What She Said
 
+<h1 align="center">That's What She Said</h1>
+
 <p align="center">
-  <img src="icon.png" alt="That's What She Said" width="100%">
+  <img src="./icon.png" alt="App Logo" width="180">
 </p>
+
 <p align="center">
-  **Streaming. Social. Personal.**
+  <strong>Streaming. Social. Personal.</strong>
 </p>
 <p align="center">
   A complete entertainment experience, designed around you.
