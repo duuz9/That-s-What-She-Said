@@ -99,10 +99,10 @@ Built to give you complete control over how you watch, discover, organize, and s
 
 Supported Platforms
 
-* ### iOS
-* ### Android
-* ### Android TV
-* ### PC
+* ### iOS ✔️
+* ### Android ✔️
+* ### Android TV ✔️
+* ### PC ✔️
 
 Languages
 
