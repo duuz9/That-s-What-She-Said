@@ -112,8 +112,11 @@ Languages
 ⸻
 
 <p align="center">
-  ** That's What She Said**
+  <img src="./That%E2%80%99s%20What%20She%20Said%20Icon.png" width="90">
 </p>
+
+<h2 align="center">That's What She Said</h2>
+
 <p align="center">
-  Your library. Your people. Your experience.
+  <i>Every story. One place.</i>
 </p>
