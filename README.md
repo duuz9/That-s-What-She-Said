@@ -93,10 +93,10 @@ Screenshots
 
 Supported Platforms
 
-* iOS
-* Android
-* Android TV
-* PC
+* ### iOS
+* ### Android
+* ### Android TV
+* ### PC
 
 Languages
 
@@ -106,7 +106,7 @@ Languages
 ⸻
 
 <p align="center">
-  **That's What She Said**
+  ** That's What She Said**
 </p>
 <p align="center">
   Your library. Your people. Your experience.
