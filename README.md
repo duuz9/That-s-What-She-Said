@@ -1,4 +1,4 @@
-#That’s What She Said
+# That's What She Said
 
 <p align="center">
   <img src="banner.png" alt="That's What She Said" width="100%">
