@@ -1,117 +1,96 @@
-# That-s-What-She-Said
-A modern all-in-one streaming app for movies and TV shows, featuring a powerful media player, smart library management, and an enhanced streaming experience.
 That’s What She Said
 
 <p align="center">
-  <img src="banner.png" width="100%" alt="That's What She Said">
-</p>
-<p align="center">
-  **Streaming, personalized. Social, connected.**
 
-A complete entertainment experience built around the way you watch, discover, and share.
+Streaming. Social. Personal.
 
-</p>
-<p align="center">
-  ![iOS]- Supported
-  ![Android]- Supportedsquare)
-  ![Android TV]-Supported
-  ![PC]- Supported
-  ![Languages](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-purple?style=flat-square)
+A complete entertainment experience, designed around you.
+
 </p>
 
 ⸻
 
 Overview
 
-That’s What She Said is an all-in-one entertainment platform that brings streaming, personalization, social interaction, and media tracking into one seamless experience.
+That’s What She Said brings streaming, media discovery, social interaction, and personalization together in one place.
 
-More than just watching movies and TV shows, it’s about making your entertainment experience entirely your own.
-
-⸻
+Built to give you complete control over how you watch, discover, organize, and share your entertainment.
 
 Features
 
 Playback & Streaming
 
-* Source Filtering — Filter and organize streaming sources with advanced filtering options.
-* Smart Source Organization — Sort and filter available sources in Arabic and English.
-* Advanced Player — A smooth and customizable playback experience.
-* Offline Downloads — Download content and watch it without an internet connection.
-* New Episode Notifications — Stay informed whenever new episodes become available.
-* Similar Recommendations — Discover titles based on similar movies and shows.
+* Advanced source filtering and organization.
+* Arabic and English source filtering.
+* Smooth playback experience.
+* Offline downloads and viewing.
+* New episode notifications.
+* Similar content recommendations.
 
-Subtitles & Accessibility
+Subtitles & Customization
 
-* 17 Additional Fonts — Choose from 17 alternative fonts beyond the original app fonts.
-* Full Subtitle Customization — Change subtitle font, size, and color.
-* Subtitle Synchronization — Fine-tune subtitle timing to match playback.
-* Subtitle Export — Export any subtitle font you prefer.
-* Embedded Subtitle Priority — Embedded subtitles are automatically prioritized.
+* 17 additional application fonts.
+* Custom subtitle fonts, sizes, and colors.
+* Subtitle synchronization adjustment.
+* Export your preferred subtitle fonts.
+* Embedded subtitles prioritized automatically.
 
 Social Experience
 
-A complete social experience built directly into the app.
-
-* Watch Party — Enjoy watching together with others.
-* Top Four — Share and showcase your top four favorite titles.
-* Friends & Activity — Add friends and explore their reviews and ratings.
-* Reviews & Ratings — Rate your watched titles and write reviews.
-* Social Profiles — Personalize your entertainment identity.
+* Full social system.
+* Watch Party.
+* Top Four collections.
+* Add friends and explore their activity.
+* Share ratings and reviews.
+* Discover what your friends are watching.
 
 Personalization
 
-Make every part of the app your own.
-
-* Custom Posters — Change movie and TV show posters.
-* Custom Backdrops — Personalize title backgrounds and banners.
-* Personal Images — Use images from your own photo library.
-* Flexible Appearance — Customize the overall look and feel of the application.
-* Six Independent Profiles — Each profile has its own library and add-ons.
+* Custom movie and TV show posters.
+* Custom backdrops and banners.
+* Use images from your own photo library.
+* Six independent profiles.
+* Separate libraries and add-ons for every profile.
+* Customizable application appearance.
 
 Integrations
 
-Connect your favorite entertainment services.
+* Letterboxd integration using your username without requiring your password.
+* Full Trakt integration.
+* Simkl integration.
+* Serializd integration for TV shows.
+* IMDb ratings and information.
 
-* Letterboxd — Connect using your username only. No password or account credentials required.
-* Trakt — Full integration for tracking and managing your entertainment activity.
-* Simkl — Connect your viewing history and tracking experience.
-* Serializd — Connect your TV show tracking experience.
-* IMDb — View ratings and title information directly while browsing.
-
-Discovery & Information
-
-Everything you need to know about a title, right where you need it.
+Discovery & Details
 
 * Detailed movie and TV show information.
-* Production details and cast information.
-* IMDb ratings displayed directly.
+* Production information and cast details.
+* Ratings and reviews.
 * Similar title recommendations.
-* Accurate ratings and reviews.
-* Personalized content discovery.
+* Detailed entertainment tracking.
 
-Add-ons & Privacy
+Privacy & Security
 
-* QR Code Add-ons — Add your extensions by scanning a QR code.
-* Protected Profiles — Secure individual profiles with a passcode.
-* Add-on Protection — Lock specific add-ons or the entire add-ons page.
-* Private Add-on Sharing — Share a private access code with someone so they can use your add-ons without exposing your add-on addresses or account credentials.
+* Passcode-protected profiles.
+* Lock individual add-ons.
+* Protect the entire add-ons section.
+* Share add-on access through private codes without exposing your add-on addresses or account credentials.
+
+Add-ons
+
+* Add extensions using QR codes.
+* Manage and organize your add-ons.
+* Separate add-on configurations across profiles.
 
 ⸻
 
 Screenshots
 
-<!-- Add your screenshots here -->
-
-Home	Discovery
-Add screenshot	Add screenshot
-Player	Social
-Add screenshot	Add screenshot
-
-⸻
+Screenshots will be added soon.
 
 Supported Platforms
 
-Platform	Support
+Platform	Availability
 iOS	Supported
 Android	Supported
 Android TV	Supported
@@ -119,21 +98,11 @@ PC	Supported
 
 Languages
 
-* Arabic
 * English
+* Arabic
 
 ⸻
-
-What’s Next?
-
-More improvements, features, and refinements are on the way.
-
-⸻
-
-<p align="center">
 
 That’s What She Said
 
 Your library. Your people. Your experience.
-
-</p>
