@@ -1,6 +1,8 @@
 # That's What She Said
 
-<img src="./That%E2%80%99s%20What%20She%20Said%20Icon.png" alt="App Logo" width="180">
+<p align="center">
+  <img src="./That%E2%80%99s%20What%20She%20Said%20Icon.png" alt="App Logo" width="180">
+</p>
 
 <p align="center">
   <strong>Streaming. Social. Personal.</strong>
